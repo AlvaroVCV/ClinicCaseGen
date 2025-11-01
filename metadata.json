@@ -1,0 +1,5 @@
+{
+  "name": "ClinicGen AI",
+  "description": "Una aplicación que utiliza la IA de Gemini para generar casos clínicos completos a partir de una única patología, ideal para estudio y práctica médica.",
+  "requestFramePermissions": []
+}
